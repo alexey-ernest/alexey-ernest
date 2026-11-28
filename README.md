@@ -5,7 +5,7 @@
 
 Gold Coast, Australia · open for remote roles
 
-I build personal AI products that act for their owners, from an agent that shows professionals' work to recruiters to an assistant that handles mail, bookings and errands. I also build tools for people who move digital money, such as a wallet that explains each transaction before signing, a trading desk for arbitrage, and a prediction game for friend groups, plus a house planner for homeowners. Earlier I led engineering on city traffic, retail checkout and trading platforms for large companies.
+I build AI agents and consumer apps that let people act on their own terms, from a personal assistant and a résumé agent recruiters can question to a house planner, a wallet that explains what it asks you to sign, and a crypto trading desk. I also make a prediction game for friend groups, and earlier engineered geological mapping, self-service checkout and smart city traffic systems.
 
 [GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
@@ -17,7 +17,7 @@ I build personal AI products that act for their owners, from an agent that shows
 
 AMA is a personal AI agent that lets software builders and other professionals show their work to recruiters and clients, who can read a published résumé and ask questions about the owner's projects. It answers only from what the owner chooses to make public, so recruiters can see what a builder has actually made without relying on a text résumé alone.
 
-`TypeScript` `Node.js` `React` `Vite` `Tailwind CSS` `PostgreSQL` `pgvector` `Restate`
+`TypeScript` `Node.js` `React` `Vite` `Tailwind CSS` `PostgreSQL` `pgvector` `Restate` `Vitest`
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c/play" alt="▶ Watch the video of AMA (0:50)" title="▶ Watch the video of AMA (0:50)" width="320"></a></p>
 
