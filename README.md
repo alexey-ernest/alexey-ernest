@@ -126,7 +126,7 @@ Verizon Smart City is a set of urban systems for cities that need to understand 
 
 Watstock's AI-powered trading platform helps traders and investors anticipate market prices and trends, so they can make more informed buying and selling decisions. It serves both mobile and web users and draws on large volumes of market data.
 
-`Spark` `Spark SQL` `Spark Streaming` `AWS EMR` `Node.js` `MongoDB` `Docker` `AWS`
+`Spark` `Spark SQL` `Spark Streaming` `AWS EMR` `Node.js` `MongoDB` `Docker` `AWS` `Travis CI`
 
 </details>
 
