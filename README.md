@@ -70,7 +70,7 @@ EdgeRunner is a monitoring and trading desk for crypto traders and arbitrage ope
 `Rust` `Tokio` `tokio-tungstenite` `crossbeam-channel` `axum` `tower-http` `SQLite` `crc32fast`
 
 <details>
-<summary>5 more projects</summary>
+<summary>6 more projects</summary>
 
 #### FIL 2026 — Football Is Life
 
@@ -127,6 +127,14 @@ Verizon Smart City is a set of urban systems for cities that need to understand 
 Watstock's AI-powered trading platform helps traders and investors anticipate market prices and trends, so they can make more informed buying and selling decisions. It serves both mobile and web users and draws on large volumes of market data.
 
 `Spark` `Spark SQL` `Spark Streaming` `AWS EMR` `Node.js` `MongoDB` `Docker` `AWS` `Travis CI`
+
+---
+
+#### Mathematician and System Programmer in Applied Mathematics and Informatics, Tomsk State University
+
+*2008*
+
+Graduated with honours, specialising in software for computing systems and machines.
 
 </details>
 
