@@ -5,7 +5,7 @@
 
 Gold Coast, Australia · open for remote roles
 
-I build AI-powered products for people and small groups: personal agents that let professionals show their work to recruiters and act for households, a house planner for homeowners, a crypto wallet and messenger, a trading desk for arbitrage traders, and a prediction game for friend groups. Earlier I built enterprise software, from self-service checkout screens to smart city traffic systems. I design each product from interface to back end and data.
+I design and build AI-powered products, from architecture through to the interface, back end, storage and outside connections. My work spans personal assistants, a Sui wallet and messenger, a house planner, a trading desk, a World Cup prediction game and a personal AI agent that lets people show their work to recruiters. I build for individuals, households, groups of friends, traders and homeowners, and bring about 15 years of software engineering experience from enterprise, fintech and real-time systems to each.
 
 [GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
