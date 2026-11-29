@@ -5,7 +5,7 @@
 
 Gold Coast, Australia · open for remote roles
 
-I design and build AI-powered products, from architecture through to the interface, back end, storage and outside connections. My work spans personal assistants, a Sui wallet and messenger, a house planner, a trading desk, a World Cup prediction game and a personal AI agent that lets people show their work to recruiters. I build for individuals, households, groups of friends, traders and homeowners, and bring about 15 years of software engineering experience from enterprise, fintech and real-time systems to each.
+I design and build AI-powered products across every layer, from interfaces and back ends to data storage and outside services. My work spans personal AI agents that act for people, a wallet that explains blockchain transactions in plain language, a messenger for groups, a house planner that helps homeowners design on their own land, a crypto arbitrage monitoring desk, a World Cup prediction game for friend groups, and earlier enterprise and fintech systems for Walmart, Verizon and Watstock. What they share is making complex tools simple for the people who use them. I have about 15 years of software engineering experience.
 
 [GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
@@ -17,7 +17,7 @@ I design and build AI-powered products, from architecture through to the interfa
 
 AMA is a personal AI agent that lets software builders and other professionals show their work to recruiters and clients, who can read a published résumé and ask questions about the owner's projects. It answers only from what the owner chooses to make public, so recruiters can see what a builder has actually made without relying on a text résumé alone.
 
-`TypeScript` `Node.js` `React` `Vite` `Tailwind CSS` `PostgreSQL` `pgvector` `Restate`
+`TypeScript` `Node.js` `React` `Vite` `PostgreSQL` `pgvector` `Restate` `Anthropic Claude`
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c/play" alt="▶ Watch the video of AMA (0:50)" title="▶ Watch the video of AMA (0:50)" width="320"></a></p>
 
