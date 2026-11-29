@@ -5,9 +5,9 @@
 
 Gold Coast, Australia · open for remote roles
 
-I design and build AI-powered products for individuals and small teams, from architecture through to every layer of the app, and I bring about 15 years of software engineering experience to this work. My projects include AMA, a personal AI agent that lets builders share their work with recruiters and clients; DeepMarket, a personal assistant that handles mail, calendar and bookings for individuals and households; OpenSui, a Sui wallet that explains each transaction before signing; Varvarovka, a house planner for designing a home on one's own land; EdgeRunner, a trading desk that ranks crypto arbitrage routes; and FIL 2026, a World Cup prediction game for friend groups. Each one is built to be clear for the people who use it.
+I build AI-powered products for people who need software that acts for them, from personal agents and wallets to planners, trading desks and games. My work spans the whole product, from interface and back end to data and outside integrations, and it serves individuals, households, traders and groups of friends. Across roles at companies such as Walmart, Verizon and Google X, and on my own projects, I have about 15 years of software engineering experience.
 
-[GitHub](https://github.com/alexey-ernest) · [\+61420118982](tel:+61420118982)
+[GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
 ### Projects
 
