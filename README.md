@@ -70,7 +70,7 @@ EdgeRunner is a monitoring and trading desk for crypto traders and arbitrage ope
 `Rust` `Tokio` `tokio-tungstenite` `crossbeam-channel` `axum` `tower-http` `SQLite` `crc32fast`
 
 <details>
-<summary>6 more projects</summary>
+<summary>7 more projects</summary>
 
 #### FIL 2026 — Football Is Life
 
@@ -135,6 +135,14 @@ Watstock's AI-powered trading platform helps traders and investors anticipate ma
 *2008*
 
 Graduated with honours, specialising in software for computing systems and machines.
+
+---
+
+#### CyclePath
+
+*Builder*
+
+CyclePath is an AI agent library I built for incidents and self-recovery of live systems such as EdgeRunner. It reads telemetry and logs in real time and uses Ops APIs to stop, pause or resync venues, resync stuck order books, change live configuration and subscribe to newly found markets, asking an administrator to confirm some actions.
 
 </details>
 
