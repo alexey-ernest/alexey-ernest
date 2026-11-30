@@ -5,7 +5,7 @@
 
 Gold Coast, Australia · open for remote roles
 
-I build AI products, with about 15 years of software engineering behind me. My work includes AI agents that help professionals show their work to recruiters, an assistant that hires helpers for email, calendar and errands, a Sui wallet that explains each transaction before signing, a house planner for homes on your own land, a crypto arbitrage monitoring desk, and a World Cup prediction game for friend groups.
+I build AI products and bring about 15 years of software engineering experience to this work. My projects include AI agents that help professionals present their work to recruiters, an assistant that hires helpers for email, calendar and errands, a Sui wallet that explains each transaction before the user signs, a house planner for homes built on the owner's own land, a crypto arbitrage monitoring desk, and a World Cup prediction game for friend groups.
 
 [GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
