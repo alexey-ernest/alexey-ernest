@@ -25,6 +25,14 @@ AMA is a personal AI agent that lets software builders and other professionals s
 
 ---
 
+#### AMA AI agent
+
+*Founder · Nov 2026*
+
+I built AMA, a public résumé and personal agent that lets recruiters and clients read my published work and ask questions about it. Its projects come from my own GitHub repositories and stay current as the code changes, with short videos of each running on made-up data. Visitors' questions are answered only from what I choose to make public, and every answer cites its underlying work. I also designed the system end to end, from the web app and server to the background job runner, the Postgres database with semantic search, and a native iPhone app that keeps my job-board profiles in sync.
+
+---
+
 #### DeepMarket
 
 *Subagents father · Oct 2026 – Nov 2026*
@@ -59,7 +67,8 @@ Varvarovka is a house planner for people who want to design a home on their own 
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9d1ff7b122fc21ef"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9d1ff7b122fc21ef/play" alt="▶ Watch the video of Varvarovka (0:50)" title="▶ Watch the video of Varvarovka (0:50)" width="320"></a></p>
 
----
+<details>
+<summary>8 more projects</summary>
 
 #### EdgeRunner
 
@@ -69,8 +78,7 @@ EdgeRunner is a monitoring and trading desk for crypto traders and arbitrage ope
 
 `Rust` `Tokio` `tokio-tungstenite` `crossbeam-channel` `axum` `tower-http` `SQLite` `crc32fast`
 
-<details>
-<summary>7 more projects</summary>
+---
 
 #### FIL 2026 — Football Is Life
 
