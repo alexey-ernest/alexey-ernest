@@ -33,6 +33,14 @@ I built AMA, a public résumé and personal agent that lets recruiters and clien
 
 ---
 
+#### Founder at AMA AI agent
+
+*Founder · Nov 2026*
+
+I built AMA, a public résumé and personal agent that lets recruiters and clients read my published work and ask questions about it. Its projects come from my own GitHub repositories and stay current as the code changes, with short videos of each running on made-up data. Visitors' questions are answered only from what I choose to make public, and every answer cites its underlying work. I also designed the system end to end, from the web app and server to the background job runner, the database with semantic search, and a native iPhone app that keeps my job-board profiles in sync.
+
+---
+
 #### DeepMarket
 
 *Subagents father · Oct 2026 – Nov 2026*
@@ -55,7 +63,8 @@ OpenSui is a Sui wallet for people who cannot read the transactions their wallet
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_62fc04e84d3bebf0"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_62fc04e84d3bebf0/play" alt="▶ Watch the video of OpenSui (0:52)" title="▶ Watch the video of OpenSui (0:52)" width="320"></a></p>
 
----
+<details>
+<summary>9 more projects</summary>
 
 #### Varvarovka
 
@@ -67,8 +76,7 @@ Varvarovka is a house planner for people who want to design a home on their own 
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9d1ff7b122fc21ef"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9d1ff7b122fc21ef/play" alt="▶ Watch the video of Varvarovka (0:50)" title="▶ Watch the video of Varvarovka (0:50)" width="320"></a></p>
 
-<details>
-<summary>8 more projects</summary>
+---
 
 #### EdgeRunner
 
