@@ -13,7 +13,7 @@ I build AI products and bring about 15 years of software engineering experience 
 
 #### AMA
 
-*Fullstack developer · Nov 2026 – present*
+*Founder &amp; architect · Nov 2026 – present*
 
 AMA is a personal AI agent that lets software builders and other professionals show their work to recruiters and clients, who can read a published résumé and ask questions about the owner's projects. It answers only from what the owner chooses to make public, so recruiters can see what a builder has actually made without relying on a text résumé alone.
 
