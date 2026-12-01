@@ -25,7 +25,7 @@ AMA is a personal AI agent that lets software builders and other professionals s
 
 ---
 
-#### Founder at AMA AI agent
+#### Founder at AMA agent
 
 *Founder · Nov 2026 - now*
 
