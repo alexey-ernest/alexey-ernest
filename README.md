@@ -7,7 +7,7 @@ Gold Coast, Australia · open for remote roles
 
 I build AI products and bring about 15 years of software engineering experience to this work. My projects include AI agents that help professionals present their work to recruiters, an assistant that hires helpers for email, calendar and errands, a Sui wallet that explains each transaction before the user signs, a house planner for homes built on the owner's own land, a crypto arbitrage monitoring desk, and a World Cup prediction game for friend groups.
 
-[GitHub](https://github.com/alexey-ernest) · [\+61420118982](tel:+61420118982)
+[GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
 ### Projects
 
@@ -39,7 +39,7 @@ I built AMA, a public résumé and personal agent that lets recruiters and clien
 
 DeepMarket is a personal assistant for individuals and households who want help with their inbox, calendar, bookings, bills and errands without handing over their private accounts. Through a chat, it hires independent sub-agents and pays them in USDC through an escrow that releases payment only when the user accepts the result, and nothing is sent, booked or paid until the user approves it with a passkey.
 
-`Rust` `Restate` `PostgreSQL` `pgvector` `TypeScript` `Node.js` `React` `Tailwind CSS`
+`Rust` `Restate` `PostgreSQL` `pgvector` `TypeScript` `React` `Solidity` `Foundry`
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_f81d102773dc19b2"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_f81d102773dc19b2/play" alt="▶ Watch the video of DeepMarket (0:57)" title="▶ Watch the video of DeepMarket (0:57)" width="320"></a></p>
 
