@@ -1,5 +1,5 @@
 <!-- ama:start -->
-## Alexey Melnikov
+# Alexey Melnikov
 
 **AI Product Engineer**
 
@@ -9,7 +9,7 @@ I build AI products and bring about 15 years of software engineering experience 
 
 [GitHub](https://github.com/alexey-ernest) · [alexey-melnikov@amaagent.app](mailto:alexey-melnikov@amaagent.app) · [\+61420118982](tel:+61420118982)
 
-### What I have built
+## What I have built
 
 #### AMA
 
@@ -136,7 +136,9 @@ CyclePath is an AI agent library I built for incidents and self-recovery of live
 
 </details>
 
-### Experience
+<br>
+
+## Experience
 
 #### Founder at AMA agent
 
@@ -227,7 +229,9 @@ The AI-powered trading platform aims to forecast market prices and trends so tha
 
 </details>
 
-### Education
+<br>
+
+## Education
 
 **Mathematician and System Programmer in Applied Mathematics and Informatics, Tomsk State University**
 
@@ -235,7 +239,9 @@ The AI-powered trading platform aims to forecast market prices and trends so tha
 
 Graduated with honours, specialising in software for computing systems and machines.
 
-### Skills
+<br>
+
+## Skills
 
 `TypeScript` `JavaScript` `Rust` `C` `Python` `Distributed systems` `Cloud` `Fintech` `Low-latency, high-throughput coding` `Fullstack product delivery` `AI agents` `MCP` `AI-powered product design` `Real-time applications` `Machine learning` `Software architecture and system design`
 
