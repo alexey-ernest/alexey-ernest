@@ -28,7 +28,7 @@ AMA is a public résumé and personal agent that lets software builders and othe
 
 </details>
 
-`TypeScript` `Node.js` `React` `Vite` `Tailwind CSS` `PostgreSQL` `pgvector` `Anthropic Claude`
+`TypeScript` `Node.js` `React` `Tailwind CSS` `PostgreSQL` `pgvector` `Anthropic Claude API` `Voyage AI`
 
 ---
 
@@ -47,7 +47,7 @@ DeepMarket is an assistant for individuals and households that handles email, ca
 
 </details>
 
-`Rust` `Restate` `PostgreSQL` `pgvector` `TypeScript` `Node.js` `React` `Solidity`
+`Rust` `Restate` `PostgreSQL` `pgvector` `Voyage AI` `TypeScript` `Node.js` `React`
 
 ---
 
