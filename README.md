@@ -28,7 +28,7 @@ AMA is a public résumé and personal agent that lets software builders and othe
 
 </details>
 
-`TypeScript` `Node.js` `React` `Tailwind CSS` `PostgreSQL` `pgvector` `Anthropic Claude API` `Voyage AI`
+`TypeScript` `Node.js` `React` `Vite` `esbuild` `PostgreSQL` `pgvector` `Restate`
 
 ---
 
