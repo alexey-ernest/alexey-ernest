@@ -148,7 +148,7 @@ I built AMA, a public résumé and personal agent that lets recruiters and clien
 
 ---
 
-#### Founder at FCFS
+#### Lead Developer at FCFS
 
 *2022 – present*
 
