@@ -47,7 +47,7 @@ DeepMarket is an assistant for individuals and households that handles email, ca
 
 </details>
 
-`Rust` `Restate` `PostgreSQL` `pgvector` `TypeScript` `Node.js` `React` `Solidity`
+`Rust` `Restate` `PostgreSQL` `pgvector` `axum` `alloy` `TypeScript` `Node.js`
 
 ---
 
