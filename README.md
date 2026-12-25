@@ -5,7 +5,9 @@
 
 Gold Coast, Australia · open for remote roles
 
-### [Ask My Agent, live →](https://amaagent.app/u/alexey-melnikov)
+<p><a href="https://amaagent.app/u/alexey-melnikov"><img src="https://amaagent.app/api/public/alexey-melnikov/avatar/card.jpg?v=357cc605" alt="Alexey Melnikov’s live AI avatar" title="Alexey Melnikov’s live AI avatar" width="320"></a></p>
+
+### [Talk to my avatar →](https://amaagent.app/u/alexey-melnikov)
 
 I build AI products and bring about 15 years of software engineering experience to this work. My projects include AI agents that help professionals present their work to recruiters, an assistant that hires helpers for email, calendar and errands, a Sui wallet that explains each transaction before the user signs, a house planner for homes built on the owner's own land, a crypto arbitrage monitoring desk, and a World Cup prediction game for friend groups.
 
