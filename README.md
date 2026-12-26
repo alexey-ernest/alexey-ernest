@@ -5,7 +5,7 @@
 
 Gold Coast, Australia · open for remote roles
 
-<p><a href="https://amaagent.app/u/alexey-melnikov"><img src="https://amaagent.app/api/public/alexey-melnikov/avatar/card.jpg?v=357cc605" alt="Alexey Melnikov’s live AI avatar" title="Alexey Melnikov’s live AI avatar" width="320"></a></p>
+<p><a href="https://amaagent.app/u/alexey-melnikov"><img src="https://amaagent.app/api/public/alexey-melnikov/avatar/card.jpg?v=8e7b86c3" alt="Alexey Melnikov’s live AI avatar" title="Alexey Melnikov’s live AI avatar" width="320"></a></p>
 
 ### [Talk to my avatar →](https://amaagent.app/u/alexey-melnikov)
 
