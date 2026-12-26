@@ -32,7 +32,7 @@ AMA is a public résumé and personal agent that lets software builders and othe
 
 </details>
 
-`TypeScript` `Node.js` `React` `Vite` `Tailwind CSS` `PostgreSQL` `pgvector` `Restate`
+`TypeScript` `Node.js` `React` `Tailwind CSS` `PostgreSQL` `pgvector` `Restate` `Anthropic Claude`
 
 ---
 
