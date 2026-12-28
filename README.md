@@ -23,8 +23,6 @@ AMA is a personal AI agent that lets builders and other professionals publish a 
 
 <p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c/play" alt="▶ Watch the video of AMA (0:50)" title="▶ Watch the video of AMA (0:50)" width="320"></a></p>
 
-<p><a href="https://amaagent.app/api/public/alexey-melnikov/shots/sht_5bee44e90c14d062"><img src="https://amaagent.app/api/public/alexey-melnikov/shots/sht_5bee44e90c14d062" alt="Priya Raman" title="Priya Raman" width="200"></a></p>
-
 <details>
 <summary>How it works</summary>
 
