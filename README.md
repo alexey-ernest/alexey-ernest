@@ -21,7 +21,7 @@ I build AI products and bring about 15 years of software engineering experience 
 
 AMA is a personal AI agent that lets builders and other professionals publish a résumé that recruiters and clients can question directly, with answers drawn only from what the owner has chosen to make public. It helps those who build many projects a year keep their career record current and prepare for interviews without rebuilding a traditional CV each time.
 
-<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_4b1144154d06670c/play" alt="▶ Watch the video of AMA (0:50)" title="▶ Watch the video of AMA (0:50)" width="320"></a></p>
+<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_cd928a4d47f3fe2d"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_cd928a4d47f3fe2d/play" alt="▶ Watch the video of AMA (0:54)" title="▶ Watch the video of AMA (0:54)" width="320"></a></p>
 
 <details>
 <summary>How it works</summary>
