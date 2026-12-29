@@ -53,25 +53,6 @@ DeepMarket is an assistant for individuals and households that handles email, ca
 
 ---
 
-#### OpenSui
-
-*Sole builder and architect · Aug 2026 – Nov 2026*
-
-OpenSui is a Sui wallet for people who cannot read the transactions their wallet asks them to sign and for new users who hold no SUI yet. It shows each transaction in plain sentences with the amounts before signing, and lets people save any transaction as a template to repeat across one wallet or many.
-
-<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_62fc04e84d3bebf0"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_62fc04e84d3bebf0/play" alt="▶ Watch the video of OpenSui (0:52)" title="▶ Watch the video of OpenSui (0:52)" width="320"></a></p>
-
-<details>
-<summary>How it works</summary>
-
-OpenSui is a non-custodial wallet for the Sui blockchain that shows people what they are signing before they sign it. Each transaction is simulated and explained in plain language, with the net change in coins shown beside it, so nobody has to approve a bare hash. Users can send coins to an address or a SuiNS name, pay network fees in other coins or receive sponsored gas, and trade, lend and borrow across several Sui protocols from one place. Any transaction can be saved as a reusable template and run again against live balances, including across a selection of wallets in a shuffled, paced sequence with a report for each run. The wallet also includes an end-to-end encrypted messenger that lets people send messages, payments and files to any Sui address without registering. The phone and browser parts of the wallet share the same core logic, and the signing happens only on the user's own device, where the keys are kept encrypted. A browser extension connects websites through the Sui Wallet Standard and opens an approval window for each request. Messages and attachments pass through a relay service, and files are stored on the Walrus network, while a separate gas station service pays network fees on the user's behalf.
-
-</details>
-
-`TypeScript` `React` `WXT` `Capacitor` `Sui TypeScript SDK` `Argon2id` `Noble curves` `Noble ciphers`
-
----
-
 #### EdgeRunner
 
 *Founder and trader · 2022–present*
@@ -88,6 +69,25 @@ EdgeRunner is a trading toolkit for crypto traders who hold coins on many exchan
 </details>
 
 `Rust` `Tokio` `tokio-tungstenite` `crossbeam-channel` `axum` `tower-http` `SQLite` `crc32fast`
+
+---
+
+#### OpenSui
+
+*Sole builder and architect · Aug 2026 – Nov 2026*
+
+OpenSui is a Sui wallet for people who cannot read the transactions their wallet asks them to sign and for new users who hold no SUI yet. It shows each transaction in plain sentences with the amounts before signing, and lets people save any transaction as a template to repeat across one wallet or many.
+
+<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_62fc04e84d3bebf0"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_62fc04e84d3bebf0/play" alt="▶ Watch the video of OpenSui (0:52)" title="▶ Watch the video of OpenSui (0:52)" width="320"></a></p>
+
+<details>
+<summary>How it works</summary>
+
+OpenSui is a non-custodial wallet for the Sui blockchain that shows people what they are signing before they sign it. Each transaction is simulated and explained in plain language, with the net change in coins shown beside it, so nobody has to approve a bare hash. Users can send coins to an address or a SuiNS name, pay network fees in other coins or receive sponsored gas, and trade, lend and borrow across several Sui protocols from one place. Any transaction can be saved as a reusable template and run again against live balances, including across a selection of wallets in a shuffled, paced sequence with a report for each run. The wallet also includes an end-to-end encrypted messenger that lets people send messages, payments and files to any Sui address without registering. The phone and browser parts of the wallet share the same core logic, and the signing happens only on the user's own device, where the keys are kept encrypted. A browser extension connects websites through the Sui Wallet Standard and opens an approval window for each request. Messages and attachments pass through a relay service, and files are stored on the Walrus network, while a separate gas station service pays network fees on the user's behalf.
+
+</details>
+
+`TypeScript` `React` `WXT` `Capacitor` `Sui TypeScript SDK` `Argon2id` `Noble curves` `Noble ciphers`
 
 ---
 
