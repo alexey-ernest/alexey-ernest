@@ -97,6 +97,8 @@ Varvarovka is a house design tool that lets someone plan a house on their own pl
 
 EdgeRunner is a monitoring and trading desk for crypto traders and arbitrage operators who hold coins on several exchanges and on-chain venues. It ranks live arbitrage routes by dollars earned per hour of capital tied up, with a safety verdict on each, so they can act only on opportunities that are executable and able to settle.
 
+<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9c3226318b4add27"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9c3226318b4add27/play" alt="▶ Watch the video of EdgeRunner (0:54)" title="▶ Watch the video of EdgeRunner (0:54)" width="320"></a></p>
+
 <details>
 <summary>How it works</summary>
 
