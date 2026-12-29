@@ -237,7 +237,7 @@ The AI-powered trading platform aims to forecast market prices and trends so tha
 
 ## Education
 
-**Masters degree in Applied Mathematics and Informatics, Tomsk State University**
+**Masters degree in Applied Mathematics and Computer Science, Tomsk State University**
 
 *2008*
 
