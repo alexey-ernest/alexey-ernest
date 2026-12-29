@@ -30,7 +30,7 @@ AMA is a personal AI agent that lets a builder or other professional publish a r
 
 </details>
 
-`TypeScript` `Node.js` `React` `Vite` `PostgreSQL` `pgvector` `Anthropic Claude API` `Voyage AI`
+`TypeScript` `Node.js` `React` `PostgreSQL` `pgvector` `Anthropic Claude` `Voyage AI` `Restate`
 
 ---
 
@@ -78,7 +78,7 @@ OpenSui is a non-custodial wallet for the Sui blockchain that shows people what 
 
 Varvarovka is a house planner for people who want to design a home on their own land without CAD skills. You describe the house in a chat and watch it appear on a 3D model of your lot, with each change checked against boundary and safety rules, and you can walk through the result at eye height.
 
-<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9d1ff7b122fc21ef"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_9d1ff7b122fc21ef/play" alt="▶ Watch the video of Varvarovka (0:50)" title="▶ Watch the video of Varvarovka (0:50)" width="320"></a></p>
+<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_e4a8325b0d4a32aa"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_e4a8325b0d4a32aa/play" alt="▶ Watch the video of Varvarovka (0:52)" title="▶ Watch the video of Varvarovka (0:52)" width="320"></a></p>
 
 <details>
 <summary>How it works</summary>
