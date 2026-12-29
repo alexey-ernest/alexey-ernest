@@ -72,25 +72,6 @@ OpenSui is a non-custodial wallet for the Sui blockchain that shows people what 
 
 ---
 
-#### Varvarovka
-
-*Experimentator · Nov 2026*
-
-Varvarovka is a house planner for people who want to design a home on their own land without CAD skills. You describe the house in a chat and watch it appear on a 3D model of your lot, with each change checked against boundary and safety rules, and you can walk through the result at eye height.
-
-<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_e4a8325b0d4a32aa"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_e4a8325b0d4a32aa/play" alt="▶ Watch the video of Varvarovka (0:52)" title="▶ Watch the video of Varvarovka (0:52)" width="320"></a></p>
-
-<details>
-<summary>How it works</summary>
-
-Varvarovka is a house design tool that lets someone plan a house on their own plot of land without CAD skills. A user can start from an empty lot or from an example villa, or simply describe the rooms they want, such as 3 bedrooms and 2 bathrooms, and receive a full single-storey plan in well under a second. Changes can be requested in plain words, such as moving the sofa 30 cm to the left, and the scene updates at once, with each saved change kept as a numbered version that can be returned to. A floor plan image or a scanned survey sheet can be imported, after which one lot is chosen and its ground is cut out as the site. Users can walk through the house and lot at eye height, opening doors and climbing small steps, and can request a photoreal render of the current view lit for a chosen date and time. The design is also checked for safety and use, flagging steep paths, pools a child could reach, and furniture that cannot be reached. The app runs in the browser as an installable web app, with its three-dimensional scene drawn by three.js and a chat assistant that edits the design only through typed tools on a server. Shared geometry rules are applied both in the browser and in a headless renderer, and the data is stored in Postgres.
-
-</details>
-
-`three.js` `delaunator` `React` `Vite` `ajv` `Postgres` `pgvector` `Anthropic Claude`
-
----
-
 #### EdgeRunner
 
 *Founder and trader · 2022–present*
@@ -107,6 +88,25 @@ EdgeRunner is a trading toolkit for crypto traders who hold coins on many exchan
 </details>
 
 `Rust` `Tokio` `tokio-tungstenite` `crossbeam-channel` `axum` `tower-http` `SQLite` `crc32fast`
+
+---
+
+#### Varvarovka
+
+*Experimentator · Nov 2026*
+
+Varvarovka is a house planner for people who want to design a home on their own land without CAD skills. You describe the house in a chat and watch it appear on a 3D model of your lot, with each change checked against boundary and safety rules, and you can walk through the result at eye height.
+
+<p><a href="https://amaagent.app/api/public/alexey-melnikov/videos/vid_e4a8325b0d4a32aa"><img src="https://amaagent.app/api/public/alexey-melnikov/videos/vid_e4a8325b0d4a32aa/play" alt="▶ Watch the video of Varvarovka (0:52)" title="▶ Watch the video of Varvarovka (0:52)" width="320"></a></p>
+
+<details>
+<summary>How it works</summary>
+
+Varvarovka is a house design tool that lets someone plan a house on their own plot of land without CAD skills. A user can start from an empty lot or from an example villa, or simply describe the rooms they want, such as 3 bedrooms and 2 bathrooms, and receive a full single-storey plan in well under a second. Changes can be requested in plain words, such as moving the sofa 30 cm to the left, and the scene updates at once, with each saved change kept as a numbered version that can be returned to. A floor plan image or a scanned survey sheet can be imported, after which one lot is chosen and its ground is cut out as the site. Users can walk through the house and lot at eye height, opening doors and climbing small steps, and can request a photoreal render of the current view lit for a chosen date and time. The design is also checked for safety and use, flagging steep paths, pools a child could reach, and furniture that cannot be reached. The app runs in the browser as an installable web app, with its three-dimensional scene drawn by three.js and a chat assistant that edits the design only through typed tools on a server. Shared geometry rules are applied both in the browser and in a headless renderer, and the data is stored in Postgres.
+
+</details>
+
+`three.js` `delaunator` `React` `Vite` `ajv` `Postgres` `pgvector` `Anthropic Claude`
 
 <details>
 <summary>2 more projects</summary>
