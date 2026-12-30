@@ -237,6 +237,12 @@ The AI-powered trading platform aims to forecast market prices and trends so tha
 
 ## Education
 
+**Postgraduate Research, Tomsk State University**
+
+*2008-2011*
+
+I carried out postgraduate research, worked on digital circuits testability and verifiability techniques.
+
 **Masters degree in Applied Mathematics and Computer Science, Tomsk State University**
 
 *2008*
