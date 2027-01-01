@@ -30,7 +30,7 @@ AMA is a personal AI agent that lets a builder or other professional publish a r
 
 </details>
 
-`TypeScript` `React` `Node.js` `PostgreSQL` `pgvector` `Anthropic Claude` `Voyage AI` `Restate`
+`TypeScript` `Node.js` `React` `PostgreSQL` `pgvector` `Anthropic Claude` `Voyage AI` `Restate`
 
 ---
 
